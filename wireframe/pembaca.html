@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <title>Rancangan Daftar Buku - Pembaca (RENCANA)</title>
+</head>
+<body>
+    <h1>Rancangan Daftar Buku</h1>
+    <p>[WIREFRAME RENCANA - bukan hasil program yang dijalankan]</p>
+    <p>Masuk sebagai Pembaca Uji (pembaca)</p>
+    <button type="button">Keluar</button>
+
+    <form method="GET" action="/buku">
+        <p>
+            <label>Cari judul
+                <input type="text" name="cari" value="Laravel">
+            </label>
+        </p>
+        <p>
+            <label>Kategori
+                <select name="kategori_id">
+                    <option value="">Semua</option>
+                    <option value="1">Pemrograman</option>
+                    <option value="2">Basis Data</option>
+                </select>
+            </label>
+        </p>
+        <button type="submit">Terapkan</button>
+    </form>
+
+    <table border="1">
+        <tr>
+            <th>Kode</th>
+            <th>Judul</th>
+            <th>Kategori</th>
+        </tr>
+        <tr>
+            <td>BK002</td>
+            <td>Belajar Laravel</td>
+            <td>Pemrograman</td>
+        </tr>
+    </table>
+</body>
+</html>

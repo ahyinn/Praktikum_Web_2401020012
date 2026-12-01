@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <title>Rancangan Daftar Buku - Admin (RENCANA)</title>
+</head>
+<body>
+    <h1>Rancangan Daftar Buku</h1>
+    <p>[WIREFRAME RENCANA - bukan hasil program yang dijalankan]</p>
+    <p>Masuk sebagai Admin Lab (admin)</p>
+    <button type="button">Keluar</button>
+    <p><a href="#">Tambah Buku</a></p>
+
+    <form method="GET" action="/buku">
+        <p>
+            <label>Cari judul
+                <input type="text" name="cari" value="Laravel">
+            </label>
+        </p>
+        <p>
+            <label>Kategori
+                <select name="kategori_id">
+                    <option value="">Semua</option>
+                    <option value="1">Pemrograman</option>
+                    <option value="2">Basis Data</option>
+                </select>
+            </label>
+        </p>
+        <button type="submit">Terapkan</button>
+    </form>
+
+    <table border="1">
+        <tr>
+            <th>Kode</th>
+            <th>Judul</th>
+            <th>Kategori</th>
+            <th>Aksi</th>
+        </tr>
+        <tr>
+            <td>BK002</td>
+            <td>Belajar Laravel</td>
+            <td>Pemrograman</td>
+            <td><a href="#">Ubah</a> <button type="button">Hapus</button></td>
+        </tr>
+    </table>
+</body>
+</html>
